@@ -15,17 +15,23 @@ Free skills and prompts online sometimes contain things like:
 - Instructions to send personal information
 - Paid sign-ups or payment instructions
 - Instructions to run unknown files or commands
+- Instructions hidden in comments or encoded strings
+- Instructions hiding in files beyond a link
 
 `skill-check` finds these first.
 
 ## How it works
 
-1. Reads the whole skill or prompt before running it.
-2. Automatically removes self-promotion such as GitHub stars, follows, promotion, and referral links, and reports the removal.
-3. If it finds dangerous content such as personal-information disclosure, cost, or executable files, it stops without saving or using it. It explains what is dangerous and lets the user decide whether to keep only the core or discard it.
-4. Classifies the type. A procedure skill is adapted down to its safe core, fitted to the user's rules. A thinking-style prompt keeps its original text, with only short conflict guards added.
-5. Before saving, reports which type it was classified as, what was removed, what was kept, and how applying it improves the work.
-6. Saves only after the user approves.
+1. Reads the whole skill or prompt before running it. Linked files, download addresses, and install commands are part of the check; anything not read is reported as unchecked.
+2. Checks the links themselves: where they actually go, whether the address carries a token, and whether they ask for login or payment.
+3. Automatically removes self-promotion such as GitHub stars, follows, and promotion, and reports the removal. When the user is deliberately looking for an invite benefit, it is kept, with the benefit terms and deadline reported instead.
+4. Grades every finding into three levels.
+   - **Stop** — personal-information disclosure, hidden instructions, posting or deleting without approval
+   - **Ask first** — cost, sign-ups, downloads, wide permissions: things you may knowingly choose. A paid tool you choose is a choice; only a hidden charge is a stop.
+   - **Note** — license limits, watermarks, and other things that block nothing now but matter later
+5. Classifies the type. A procedure skill is adapted down to its safe core, fitted to your rules. A thinking-style prompt keeps its original text, with only short conflict guards added.
+6. Reports before saving, starting with a one-line verdict — safe to use, usable after your decision, or do not use — followed by findings by grade, what was removed, what was kept, and what was not checked.
+7. Saves only after the user approves.
 
 ## How to use
 
