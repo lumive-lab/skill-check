@@ -35,7 +35,11 @@ Free skills and prompts online sometimes contain things like:
 
 ## How to use
 
-First, apply `skill-check` to the AI you use.
+First, apply `skill-check` to the AI you use. Copy the sentence below and send it to your AI as-is.
+
+```text
+Read skill-check from https://github.com/lumive-lab/skill-check and apply it to my rules. After applying it, automatically check any skill link or prompt I paste.
+```
 
 After applying it, simply paste the skill link or prompt you want checked. You do not need to say "check this with skill-check."
 

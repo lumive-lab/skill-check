@@ -35,7 +35,11 @@
 
 ## 사용법
 
-먼저 `skill-check`를 본인이 사용하는 AI에 적용합니다.
+먼저 `skill-check`를 본인이 사용하는 AI에 적용합니다. 아래 문장을 복사해서 AI에게 그대로 보내면 됩니다.
+
+```text
+https://github.com/lumive-lab/skill-check 이 저장소의 skill-check를 읽고, 내 규칙에 맞게 적용해줘. 적용한 뒤에는 내가 스킬 링크나 프롬프트를 넣으면 자동으로 검사해줘.
+```
 
 `skill-check`를 적용한 뒤에는 검사하고 싶은 스킬 링크나 프롬프트를 그냥 넣으면 됩니다. 따로 "skill-check로 검사해줘"라고 말하지 않아도 됩니다.
 
